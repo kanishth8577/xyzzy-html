@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+    <h2>Student Registration Form</h2>
+    <p>Please complete all required fields in the form below</p>
+    <fieldset>
+        <legend>Personal Information</legend>
+        <table>
+            <form>
+            <tr>
+                <td>
+                    <label for="Full Name:">Full Name:</label>
+                    <input type="text" id="Full Name:" placeholder="Enter Your full name" required size="30"> (required)
+                <br>
+                </td>
+                <td>
+                    
+                    <label for="Date of Birth:">Date of Birth:</label>
+                    <input type="text" id="Date of Birth:" placeholder="dd-mm-yyyy" required> (required)
+                <br>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    
+                    <label for="Roll Number:">Roll Number:</label>
+                    <input type="text" id="Roll Number:" placeholder="e.g. CS001" required> (required)
+                <br>
+                </td>
+                <td>
+                    
+                    <label for="Phone Number:">Phone Number:</label>
+                    <input type="tel" id="Phone Number:" placeholder="10-digit phone number" required maxlength="10"> (required)
+                <br>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    
+                    <label for="Email Address:">Email Address:</label>
+                    <input type="email" id="Email Address:" placeholder="example@domain.com" required size="40"> (required)
+                
+                </td>
+                <td>
+                    
+                    <label for="Gender:">Gender:</label>
+                    <input type="text" id="Gender:" placeholder="Male/Female/Other" required> (required)
+                
+                </td>
+            </tr>
+        </table>
+    </fieldset><br> 
+    <fieldset>
+        <legend>Address Information</legend>
+        <table>
+            <tr>
+                <td>
+                    
+                    <label for="Address Line 1:">Address Line 1:</label>
+                    <input type="text" id="Address Line 1:" placeholder="House/Flat no., Street" required size="50"> (required)
+                <br>
+                </td>
+            </tr>  
+            <tr> 
+                <td>
+                    
+                    <label for="Address Line 2:">Address Line 2:</label>
+                    <input type="text" id="Address Line 2:" placeholder="Area / Locality" size="50"> (optional)
+                    <br>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    
+                    <label for="City:">City:</label>
+                    <input type="text" id="City:" placeholder="City name" required> (required)
+                <br>
+                </td>
+                <td>
+                    
+                    <label for="State:">State:</label>
+                    <input type="text" id="State:" placeholder="State name" required> (required)
+                <br>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    
+                    <label for="PIN Code:">PIN Code:</label>
+                    <input type="text" id="6-digit PIN:" placeholder="6-digit PIN" required> (required)
+                
+                </td>
+            </tr>
+        </table>
+    </fieldset><br>
+    <fieldset>
+        <legend>Additional Information</legend>
+        <table>
+            <tr>
+                <td>
+                    
+                    <label for="Course:">Course:</label>
+                    <input type="text" id="Course:" placeholder="B.Tech / B.Pharm / MCA / Others" required size="40"> (required)
+                <br> 
+                </td>
+                <td>
+                    
+                    <label for="Department:">Department:</label>
+                    <input type="text" id="Department:" placeholder="CSE / ECE / ME / Others" required> (required)
+                <br>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    
+                    <label for="Password:">Password:</label>
+                    <input type="password" id="Password:" placeholder="Min 8 characters" required> (required, type="password")
+                
+                </td>
+                <td>
+                    
+                    <label for="Hobbies:">Hobbies:</label>
+                    <input type="text" id="Hobbies:" placeholder="e.g. Reading, Music, Sports"> (optional, maxlength="50")
+                
+                </td>
+            </tr>
+        </table>
+    </fieldset>
+    <p>
+        <input type="checkbox" name="terms" required>
+        I agree to the terms and conditions.(required)
+    </p>
+    <input type="submit" name="Submit" id="Submit">
+    <input type="reset" value="Clear Form">
+    </form>
+</body>
+</html>
